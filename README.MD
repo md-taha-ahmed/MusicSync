@@ -1,0 +1,1 @@
+simple file syncing script to share my music across my devices  
